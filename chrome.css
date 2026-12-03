@@ -1,7 +1,7 @@
 /* Arc-Style Find Bar for Zen Browser
  * A compact find bar floating in the top-right corner of the page:
  *   [ search field   3 of 12 ] ⌃ ⌄ ✕
- * Built against the find bar markup of Zen 1.24.x (Firefox findbar.js).
+ * Built against the find bar markup of Zen 1.24.x/1.25.x (Firefox findbar.js).
  * Tweak it with the variables in :root below.
  */
 
