@@ -104,7 +104,7 @@ Edit the variables at the top of `chrome.css` (`--arc-findbar-width`, `--arc-fin
 
 ## Known limitations
 
-- Tested on Zen 1.25b (aarch64), Firefox 161.0, macOS (Darwin 27.2.0), including split view. Not tested on Windows or Linux yet.
+- Tested on Zen 1.28b (aarch64), Firefox 162.0.2, macOS (Darwin 27.3.0). Split view tested on Zen 1.24.3b. Not tested on Windows or Linux yet.
 - Zen updates can change the find bar and break the layout.
 - The install script uses Zen's internal mod format, which isn't officially documented. A future Zen version could change it.
 - The match count hides the word after the numbers. For locales that put the word before the numbers (French, Italian, Portuguese, Catalan, Chinese, Japanese, Turkish, Swedish), the full label is kept on one line instead.
